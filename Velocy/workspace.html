@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your Velocy App Workspace">
+      <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="color-scheme" content="dark">
+     <link rel="icon" href="assets/velocy_favicon.png" type="image/png">
+    <link rel="preload" href="style.css" as="style">
+    <link rel="stylesheet" href="style.css">
+    <title>Velocy | Your Workspace</title>
+    <style>
+        html {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <main class="velocy-workspace">
+        <!-- VELOCY FAKE SHOWCASE APP -->
+            <section class="hero workspace-dashboard">
+        
+        <div class="container-hero">
+            <!-- VELOCY DASBOARD UI -->
+             <div class="velocy-shell">
+            <div class="velocy-app">           
+                    <!-- SIDEBAR -->
+                     <aside class="sidebar">
+                        <button class="a-login-btn" type="button" tabindex="0" aria-expanded="false">
+                                <span class="a-velocy">Velocy</span>
+                                 <div class="icon i-login">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255, 255, 0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down-icon lucide-chevron-down"><path d="m6 9 6 6 6-6"></path></svg>
+                               </div>
+                            </button>
+                            <div class="mobile-nav-dropdown">
+                                <div class="sidebar-link active" data-view="goals"><button>Goals</button>...</div>
+                                <div class="sidebar-link" data-view="projects"><button>Projects</button>...</div>
+                                <div class="sidebar-link"><button>Team</button>...</div>
+                                <div class="sidebar-link"><button>Inbox</button>...</div>
+                                <div class="sidebar-link"><button>Settings</button>...</div>
+                            </div>
+
+                        <div class="sidebar-links one">
+                            <div class="sidebar-link active" data-view="goals">
+                                <button>Goals</button>
+                                <div class="icon i-sidebar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255, 255, 255, 0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crosshair-icon lucide-crosshair"><circle cx="12" cy="12" r="10"/><line x1="22" x2="18" y1="12" y2="12"/><line x1="6" x2="2" y1="12" y2="12"/><line x1="12" x2="12" y1="6" y2="2"/><line x1="12" x2="12" y1="22" y2="18"/></svg>
+                                </div>
+                            </div>
+                            <div class="sidebar-link" data-view="projects">
+                                <button>Projects</button>
+                                <div class="icon i-sidebar">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255, 255, 255, 0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-grid-icon lucide-layout-grid"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+                                </div>
+                            </div>
+                            <div class="sidebar-link">
+                                <button>Team</button> 
+                                <div class="icon i-sidebar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255, 255, 255, 0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users-icon lucide-users"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg>
+                                </div>
+                            </div>
+                            <div class="sidebar-link" >
+                                <button>Inbox</button> 
+                                <div class="icon i-sidebar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255, 255, 255, 0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inbox-icon lucide-inbox"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
+                                </div>
+                            </div>
+                            <div class="sidebar-link" >
+                                <button>Settings</button> 
+                                <div class="icon i-sidebar">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255, 255, 255, 0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2-icon lucide-settings-2"><path d="M14 17H5"/><path d="M19 7h-9"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+                                </div>
+                            </div>
+                        </div>
+
+                       <span class="sidebar-group-label">
+                        This Week
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </span>
+
+                    <div class="sidebar-links two">
+                        <div class="sidebar-link">
+                            <button>Launch v2.0</button>
+                            <div class="icon i-error">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                            </div>
+                        </div>
+                        <div class="sidebar-link">
+                            <button>Ship Mobile App</button>
+                            <div class="icon i-atRisk">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0 0 20"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                            </div>
+                        </div>
+                        <div class="sidebar-link">
+                            <button>Deploy Release</button>
+                            <div class="icon i-success">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                            </div>
+                        </div>
+                    </div>
+
+                        <div class="sidebar-user">
+                            <img src="assets/mark-thompson.webp" alt="Velocy profile photo">
+                        </div>
+
+                     </aside>
+
+                      <!-- MAIN CONTENT -->
+
+                     <!-- TOP BAR -->
+                      <div class="velocy-main">
+                      <div class="top-bar">
+                        <div class="workspace-person">
+                            <span class="bullet-divider workspace-divider">|</span>
+                        <span class="workspace-label">Workspace ></span>
+                        <span id="display-name">Workspace</span>
+                        </div>
+                        
+
+                        <div class="topbar-left">
+                        <p class="page-title" id="page-title">GOALS</p>
+                        <span class="breadcrumb">> This Week</span>
+                        </div>
+
+                        <div class="topbar-right">
+
+                            
+                            <div class="momentum-content">
+                            <div class="momentum-score">
+                            <span class="score">94</span>
+                             <div class="icon i-momentum">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-icon lucide-arrow-up"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+                                </div>
+                                 </div>
+
+                                <span class="bullet-divider">•</span>
+                             <div class="momentum-txt">
+                            <p>Momentum</p>
+                               
+                            </div>
+
+                            <span class="bullet-divider">•</span>
+                            <div class="newgoal-wrapper">
+                                <button class="newgoal-btn-trigger newgoal-btn">New Goal +</button>
+                                <div class="newgoal-dropdown">
+                                    <input class="goal-input" type="text" placeholder="Goal name" />
+                                    <input class="goal-input" type="text" placeholder="Due date (e.g. Apr 20)" />
+                                    <select class="goal-select">
+                                    <option value="On Track">On Track</option>
+                                    <option value="At Risk">At Risk</option>
+                                    <option value="Blocked">Blocked</option>
+                                    <option value="Done">Done</option>
+                                    </select>
+                                    <select class="goal-select" id="goal-assignee">
+                                        <option value="james-patel">James Patel</option>
+                                        <option value="emily-chen">Emily Chen</option>
+                                        <option value="daniel-ruiz">Daniel Ruiz</option>
+                                        <option value="priya-shah">Priya Shah</option>
+                                        <option value="sofia-alvarez">Sofia Alvarez</option>
+                                        <option value="mark-thompson">Mark Thompson</option>
+                                        </select>
+                                    <button class="goal-add-btn">Add Goal</button>
+                                </div>
+                                </div>
+                            </div>
+                        </div>
+
+                      </div>
+
+                     
+                       <div class="velocy-goals">
+
+
+                        <div class="view" data-view="goals">
+                        <div class="summary-topbar">
+                        <div class="goal-summary">
+                            <div class="sum goals">
+                                <div class="icon i-goal i-sum">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target-icon lucide-target"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                                </div>
+                                <div class="summary">
+                                    <span class="txt">Goals</span>
+                                    <span class="number">3</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <span class="bullet-divider  summary-divider">•</span>
+
+                        <div class="goal-summary mob-rightAlgn">
+                            <div class="sum goals">
+                                <div class="icon i-task i-sum">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-check-icon lucide-check-check"><path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/></svg>
+                                </div>
+                                <div class="summary">
+                                    <span class="txt">Tasks Done</span>
+                                    <span class="number">9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <span class="bullet-divider summary-divider">•</span>
+
+                        <div class="goal-summary">
+                            <div class="sum goals">
+                                <div class="icon i-blocker i-sum">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+                                </div>
+                                <div class="summary">
+                                    <span class="txt">Blockers</span>
+                                    <span class="number">11</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="summary-actions">
+                            <div class="icon i-action">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                            </div>
+                            <!-- replace your sort icon div with this -->
+                        <div class="sort-wrapper">
+                            <div class="icon i-action i-sort">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20V4"/><path d="m4 8 4-4 4 4"/><path d="M16 4v16"/><path d="m12 16 4 4 4-4"/></svg>
+                        </div>
+                        <div class="sort-dropdown">
+                            <div class="sort-option active" data-sort="status">Status</div>
+                            <div class="sort-option" data-sort="progress">Progress</div>
+                            <div class="sort-option" data-sort="date">Due Date</div>
+                            <div class="sort-option" data-sort="id">ID</div>
+                        </div>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="goal-list all-goals">
+
+                        <!-- BLOCKED -->
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-104</div>
+                            <div class="goal-name">Ship Mobile App</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 5</div>
+                            <div class="progress">20%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                                </div>
+                                <span>Blocked</span>
+                            </div>
+                            <div class="assignee"><img src="assets/daniel-ruiz.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-109</div>
+                            <div class="goal-name">Fix Auth Errors</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 3</div>
+                            <div class="progress">12%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                                </div>
+                                <span>Blocked</span>
+                            </div>
+                            <div class="assignee"><img src="assets/emily-chen.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-112</div>
+                            <div class="goal-name">Resolve Payment Gateway</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 4</div>
+                            <div class="progress">8%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                                </div>
+                                <span>Blocked</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-112</div>
+                            <div class="goal-name">Resolve Payment Gateway</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 4</div>
+                            <div class="progress">8%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                                </div>
+                                <span>Blocked</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-112</div>
+                            <div class="goal-name">Resolve Payment Gateway</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 4</div>
+                            <div class="progress">8%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                                </div>
+                                <span>Blocked</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-112</div>
+                            <div class="goal-name">Resolve Payment Gateway</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 4</div>
+                            <div class="progress">8%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                                </div>
+                                <span>Blocked</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <!-- AT RISK -->
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-103</div>
+                            <div class="goal-name">Redesign Onboarding</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 2</div>
+                            <div class="progress">45%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                                </div>
+                                <span>At Risk</span>
+                            </div>
+                            <div class="assignee"><img src="assets/emily-chen.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                         <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-103</div>
+                            <div class="goal-name">Redesign Onboarding</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 2</div>
+                            <div class="progress">45%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                                </div>
+                                <span>At Risk</span>
+                            </div>
+                            <div class="assignee"><img src="assets/emily-chen.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                         <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-103</div>
+                            <div class="goal-name">Redesign Onboarding</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 2</div>
+                            <div class="progress">45%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                                </div>
+                                <span>At Risk</span>
+                            </div>
+                            <div class="assignee"><img src="assets/emily-chen.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-110</div>
+                            <div class="goal-name">Q2 Roadmap Review</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 6</div>
+                            <div class="progress">33%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                                </div>
+                                <span>At Risk</span>
+                            </div>
+                            <div class="assignee"><img src="assets/priya-shah.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <!-- ON TRACK -->
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-102</div>
+                            <div class="goal-name">Launch v2.0</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Mar 28</div>
+                            <div class="progress">78%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                                </div>
+                                <span>On Track</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                         <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-102</div>
+                            <div class="goal-name">Launch v2.0</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Mar 28</div>
+                            <div class="progress">78%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                                </div>
+                                <span>On Track</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+
+                         <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-102</div>
+                            <div class="goal-name">Launch v2.0</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Mar 28</div>
+                            <div class="progress">78%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                                </div>
+                                <span>On Track</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+
+                         <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-102</div>
+                            <div class="goal-name">Launch v2.0</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Mar 28</div>
+                            <div class="progress">78%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                                </div>
+                                <span>On Track</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-105</div>
+                            <div class="goal-name">Deploy Release</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Mar 28</div>
+                            <div class="progress">18%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                                </div>
+                                <span>On Track</span>
+                            </div>
+                            <div class="assignee"><img src="assets/priya-shah.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-111</div>
+                            <div class="goal-name">Notification System</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Apr 10</div>
+                            <div class="progress">54%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+                                </div>
+                                <span>On Track</span>
+                            </div>
+                            <div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <!-- DONE -->
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-106</div>
+                            <div class="goal-name">API Documentation</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Mar 20</div>
+                            <div class="progress">100%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/></svg>
+                                </div>
+                                <span>Done</span>
+                            </div>
+                            <div class="assignee"><img src="assets/sofia-alvarez.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+                        <div class="goal">
+                            <div class="goal-col">
+                            <div class="goal-id">VL-108</div>
+                            <div class="goal-name">Migrate to PostgreSQL</div>
+                            </div>
+                            <div class="goal-col flex-center">
+                            <div class="due-date">Mar 18</div>
+                            <div class="progress">100%</div>
+                            </div>
+                            <div class="goal-col flex-right">
+                            <div class="status">
+                                <div class="icon i-status">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/></svg>
+                                </div>
+                                <span>Done</span>
+                            </div>
+                            <div class="assignee"><img src="assets/emily-chen.webp" alt="assigned user"></div>
+                            </div>
+                        </div>
+
+
+                        </div>
+
+                       </div>
+
+                       <div class="view" data-view="projects" style="display:none;">
+                        <div class="summary-topbar">
+                            <div class="goal-summary"><div class="sum"><div class="icon i-sum" style="width:1.6rem;height:1.6rem"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></div><div class="summary"><span class="txt">Projects</span><span class="number">4</span></div></div></div>
+                            <span class="bullet-divider">•</span>
+                            <div class="goal-summary"><div class="sum"><div class="icon i-task i-sum" style="width:1.6rem;height:1.6rem"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/></svg></div><div class="summary"><span class="txt">Active</span><span class="number">3</span></div></div></div>
+                            <span class="bullet-divider">•</span>
+                            <div class="goal-summary"><div class="sum"><div class="icon i-blocker i-sum" style="width:1.6rem;height:1.6rem"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></div><div class="summary"><span class="txt">Blocked</span><span class="number">2</span></div></div></div>
+                        </div>
+                        <div class="goal-list">
+                            <div class="goal"><div class="goal-col"><div class="goal-id">PR-01</div><div class="goal-name">Mobile App v2</div></div><div class="goal-col flex-center"><div class="due-date">Apr 10</div><div class="progress">62%</div></div><div class="goal-col flex-right"><div class="status"><div class="icon i-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div><span>Blocked</span></div><div class="assignee"><img src="assets/daniel-ruiz.webp" alt="assigned user"></div></div></div>
+                            <div class="goal"><div class="goal-col"><div class="goal-id">PR-02</div><div class="goal-name">API Overhaul</div></div><div class="goal-col flex-center"><div class="due-date">Apr 15</div><div class="progress">40%</div></div><div class="goal-col flex-right"><div class="status"><div class="icon i-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></div><span>At Risk</span></div><div class="assignee"><img src="assets/emily-chen.webp" alt="assigned user"></div></div></div>
+                            <div class="goal"><div class="goal-col"><div class="goal-id">PR-03</div><div class="goal-name">Design System</div></div><div class="goal-col flex-center"><div class="due-date">Apr 20</div><div class="progress">75%</div></div><div class="goal-col flex-right"><div class="status"><div class="icon i-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></div><span>On Track</span></div><div class="assignee"><img src="assets/priya-shah.webp" alt="assigned user"></div></div></div>
+                            <div class="goal"><div class="goal-col"><div class="goal-id">PR-04</div><div class="goal-name">Auth Refactor</div></div><div class="goal-col flex-center"><div class="due-date">Mar 30</div><div class="progress">100%</div></div><div class="goal-col flex-right"><div class="status"><div class="icon i-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.5"><circle cx="12" cy="12" r="10"/></svg></div><span>Done</span></div><div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div></div></div>
+                            <div class="goal"><div class="goal-col"><div class="goal-id">PR-05</div><div class="goal-name">Dashboard Analytics</div></div><div class="goal-col flex-center"><div class="due-date">Apr 22</div><div class="progress">28%</div></div><div class="goal-col flex-right"><div class="status"><div class="icon i-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></div><span>Blocked</span></div><div class="assignee"><img src="assets/priya-shah.webp" alt="assigned user"></div></div></div>
+
+                            <div class="goal"><div class="goal-col"><div class="goal-id">PR-06</div><div class="goal-name">Onboarding Flow</div></div><div class="goal-col flex-center"><div class="due-date">Apr 25</div><div class="progress">51%</div></div><div class="goal-col flex-right"><div class="status"><div class="icon i-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></div><span>At Risk</span></div><div class="assignee"><img src="assets/james-patel.webp" alt="assigned user"></div></div></div>
+
+                            <div class="goal"><div class="goal-col"><div class="goal-id">PR-07</div><div class="goal-name">Notification Centre</div></div><div class="goal-col flex-center"><div class="due-date">Apr 28</div><div class="progress">67%</div></div><div class="goal-col flex-right"><div class="status"><div class="icon i-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></div><span>On Track</span></div><div class="assignee"><img src="assets/sofia-alvarez.webp" alt="assigned user"></div></div></div>
+
+                            <div class="goal"><div class="goal-col"><div class="goal-id">PR-08</div><div class="goal-name">Billing Integration</div></div><div class="goal-col flex-center"><div class="due-date">Mar 25</div><div class="progress">100%</div></div><div class="goal-col flex-right"><div class="status"><div class="icon i-status"><svg width="14" height="14" viewBox="0 0 24 24" fill="#94a3b8" stroke="#94a3b8" stroke-width="1.5"><circle cx="12" cy="12" r="10"/></svg></div><span>Done</span></div><div class="assignee"><img src="assets/emily-chen.webp" alt="assigned user"></div></div></div>
+                                                    </div>
+                    </div>
+                       </div>
+                       </div>
+                       <div class="activity-panel">
+                            <div class="activity-header">
+                                <span class="activity-title">Activity</span>
+                            </div>
+                            <div class="activity-feed">
+                                <div class="activity-item">
+                                <div class="assignee"><img src="assets/james-patel.webp" alt="user"></div>
+                                <div class="activity-txt"><span class="activity-name">James</span> completed <span class="activity-highlight">API auth task</span><span class="activity-time">2m ago</span></div>
+                                </div>
+                                <div class="activity-item">
+                                <div class="assignee"><img src="assets/emily-chen.webp" alt="user"></div>
+                                <div class="activity-txt"><span class="activity-name">Emily</span> added blocker to <span class="activity-highlight">Ship Mobile App</span><span class="activity-time">8m ago</span></div>
+                                </div>
+                                <div class="activity-item">
+                                <div class="assignee"><img src="assets/priya-shah.webp" alt="user"></div>
+                                <div class="activity-txt"><span class="activity-name">Priya</span> moved <span class="activity-highlight">Q2 Roadmap</span> to At Risk<span class="activity-time">14m ago</span></div>
+                                </div>
+                                <div class="activity-item">
+                                <div class="assignee"><img src="assets/daniel-ruiz.webp" alt="user"></div>
+                                <div class="activity-txt"><span class="activity-name">Daniel</span> created goal <span class="activity-highlight">Resolve Payment Gateway</span><span class="activity-time">22m ago</span></div>
+                                </div>
+                                <div class="activity-item">
+                                <div class="assignee"><img src="assets/sofia-alvarez.webp" alt="user"></div>
+                                <div class="activity-txt"><span class="activity-name">Sofia</span> completed <span class="activity-highlight">Migrate to PostgreSQL</span><span class="activity-time">1h ago</span></div>
+                                </div>
+                                <div class="activity-item">
+                                <div class="assignee"><img src="assets/mark-thompson.webp" alt="user"></div>
+                                <div class="activity-txt"><span class="activity-name">Mark</span> updated Momentum Score to <span class="activity-highlight">94</span><span class="activity-time">2h ago</span></div>
+                                </div>
+                                <div class="activity-item">
+                                <div class="assignee"><img src="assets/james-patel.webp" alt="user"></div>
+                                <div class="activity-txt"><span class="activity-name">James</span> marked <span class="activity-highlight">API Documentation</span> as Done<span class="activity-time">3h ago</span></div>
+                                </div>
+                            </div>
+                        </div>
+                         <button class="activity-toggle"><svg class="i-toggle" width="16" height="16" viewBox="0 0 16 16" fill="#fff" role="img" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M4.53 5.47a.75.75 0 0 0-1.06 1.06l4 4a.75.75 0 0 0 1.054.007l4-3.903a.75.75 0 0 0-1.048-1.073l-3.47 3.385L4.53 5.47Z"></path></svg></button>
+
+            </div>
+        </div> 
+        </div>
+    </section>
+    </main>
+    <script src="formsubmit.js"></script>
+    <script src="app.js"> </script>
+</body>
+</html>
