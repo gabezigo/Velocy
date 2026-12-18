@@ -4,7 +4,7 @@ const statusIcons={Blocked:'<svg width="14" height="14" viewBox="0 0 24 24" fill
 
 ;(function () {
   var WEBHOOK = 'https://rendr.app.n8n.cloud/webhook-test/milestone';
-  var USER = { name: 'James Mitchell', email: 'YOUR_EMAIL' };
+  var USER = { name: 'James Mitchell', email: 'gzigo1995@gmail.com' };
   var btn = document.getElementById('ship-btn');
   if (!btn) return;
   var force = location.search.indexOf('ms=1') !== -1;
