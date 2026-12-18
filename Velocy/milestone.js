@@ -1,6 +1,6 @@
 (function () {
   var WEBHOOK = 'https://rendr.app.n8n.cloud/webhook-test/milestone';
-  var USER = { name: 'James Mitchell', email: 'YOUR_EMAIL' };
+  var USER = { name: 'James Mitchell', email: 'gzigo1995@gmail.com' };
   var list = document.querySelector('.goal-list');
   if (!list) return;
   var force = location.search.indexOf('ms=1') !== -1;
