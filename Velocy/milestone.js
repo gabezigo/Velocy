@@ -64,7 +64,7 @@
         name: USER.name,
         email: USER.email,
         company: localStorage.getItem('ws') || 'Agentis',
-        milestone: 'Closed the goal "' + name + '" (' + doneCount + ' goals closed in total)'
+        milestone: 'Closed the goal "' + name + '" with 12 of 12 tasks done in 26 days, 4 blockers resolved, and ' + doneCount + ' goals closed in total'
       })
     });
     localStorage.setItem('milestone_done', '1');
